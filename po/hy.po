@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: granite\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-20 01:11+0000\n"
-"PO-Revision-Date: 2026-11-24 21:04+0000\n"
+"PO-Revision-Date: 2026-12-03 21:04+0000\n"
 "Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
 "Language-Team: Armenian <https://l10n.elementaryos.org/projects/desktop/"
 "granite/hy/>\n"
@@ -100,28 +100,28 @@ msgstr "Հիմա"
 #, c-format
 msgid "%dm ago"
 msgid_plural "%dm ago"
-msgstr[0] "%d ր առաջ"
+msgstr[0] "%d րոպե առաջ"
 msgstr[1] "%d ր առաջ"
 
 #: lib/DateTime.vala:70
 #, c-format
 msgid "%dh ago"
 msgid_plural "%dh ago"
-msgstr[0] "%d ժ առաջ"
+msgstr[0] "%d ժամ առաջ"
 msgstr[1] "%d ժ առաջ"
 
 #: lib/DateTime.vala:76
 #, c-format
 msgid "in %dm"
 msgid_plural "in %dm"
-msgstr[0] "%d ր հետո"
+msgstr[0] "%d րոպե հետո"
 msgstr[1] "%d ր հետո"
 
 #: lib/DateTime.vala:79
 #, c-format
 msgid "in %dh"
 msgid_plural "in %dh"
-msgstr[0] "%d ժ հետո"
+msgstr[0] "%d ժամ հետո"
 msgstr[1] "%d ժ հետո"
 
 #: lib/DateTime.vala:85
