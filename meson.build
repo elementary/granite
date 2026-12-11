@@ -51,14 +51,20 @@ if get_option('gtk-stylesheets')
     )
 endif
 
+gtk_dep = dependency('gtk4', version: '>=4.12')
+
 libgranite_deps = [
     dependency('gee-0.8'),
     dependency('gio-2.0', version: '>=' + glib_min_version),
     gio_os_dep,
     dependency('glib-2.0', version: '>=' + glib_min_version),
     dependency('gobject-2.0', version: '>=' + glib_min_version),
-    dependency('gtk4', version: '>=4.12'),
+    gtk_dep,
 ]
+
+if gtk_dep.version().version_compare('>=4.20')
+    add_project_arguments('--define=GTK_4_20', language: 'vala')
+endif
 
 pkgconfig = import('pkgconfig')
 gnome = import('gnome')
