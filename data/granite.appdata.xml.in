@@ -10,6 +10,23 @@
     <p>A companion library for GTK and GLib that provides complex widgets and convenience methods designed for use in apps built for elementary OS.</p>
   </description>
   <releases>
+    <release version="6.3.0" date="2026-12-11" urgency="medium">
+      <description>
+        <p>New Features:</p>
+        <ul>
+          <li>ContractorProxy: Rename DBus RDNN to io.elementary.contractor</li>
+          <li>Deprecate widgets removed in Granite 7</li>
+        </ul>
+        <p>Improvements:</p>
+        <ul>
+          <li>Updated translations</li>
+        </ul>
+        <p>Fixes:</p>
+        <ul>
+          <li>DynamicNotebook: Replace deprecated child property of Gtk.MenuItem</li>
+        </ul>
+      </description>
+    </release>
     <release version="6.2.0" date="2021-11-23" urgency="medium">
       <description>
         <p>New Features:</p>
