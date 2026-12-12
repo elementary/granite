@@ -163,8 +163,22 @@ public class Granite.StyleManager : Object {
         var gtk_settings = Gtk.Settings.get_for_display (display);
         if (color_scheme == NO_PREFERENCE) {
             var granite_settings = Granite.Settings.get_default ();
+#if GTK_4_20
+            if (granite_settings.prefers_color_scheme == DARK) {
+                gtk_settings.gtk_interface_color_scheme = Gtk.InterfaceColorScheme.DARK;
+            } else if (granite_settings.prefers_color_scheme == LIGHT) {
+                gtk_settings.gtk_interface_color_scheme = Gtk.InterfaceColorScheme.LIGHT;
+            } else {
+                gtk_settings.gtk_interface_color_scheme = Gtk.InterfaceColorScheme.DEFAULT;
+            }
+#endif /* GTK_4_20 */
             gtk_settings.gtk_application_prefer_dark_theme = granite_settings.prefers_color_scheme == DARK;
         } else {
+#if GTK_4_20
+            gtk_settings.gtk_interface_color_scheme = color_scheme == DARK
+                ? Gtk.InterfaceColorScheme.DARK
+                : Gtk.InterfaceColorScheme.LIGHT;
+#endif /* GTK_4_20 */
             gtk_settings.gtk_application_prefer_dark_theme = color_scheme == DARK;
         }
     }
