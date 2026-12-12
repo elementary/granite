@@ -9,7 +9,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-20 01:11+0000\n"
 "PO-Revision-Date: 2026-12-13 13:04+0000\n"
-"Last-Translator: Italo Felipe Capasso Ballesteros <italo@gp-mail.com>\n"
+"Last-Translator: Davit Yedigaryan <davit.yedigaryan.1993@gmail.com>\n"
 "Language-Team: Spanish <https://l10n.elementaryos.org/projects/desktop/"
 "granite/es/>\n"
 "Language: es\n"
@@ -38,27 +38,27 @@ msgstr "Lima"
 
 #: lib/Constants.vala:250
 msgid "Mint"
-msgstr ""
+msgstr "Menta"
 
 #: lib/Constants.vala:251
 msgid "Blueberry"
-msgstr ""
+msgstr "Arándano"
 
 #: lib/Constants.vala:252
 msgid "Grape"
-msgstr ""
+msgstr "Uva"
 
 #: lib/Constants.vala:253
 msgid "Bubblegum"
-msgstr ""
+msgstr "Chicle"
 
 #: lib/Constants.vala:254
 msgid "Cocoa"
-msgstr ""
+msgstr "Cacao"
 
 #: lib/Constants.vala:255
 msgid "Slate"
-msgstr ""
+msgstr "Pizarra"
 
 #: lib/Constants.vala:256
 msgid "Latte"
@@ -66,7 +66,7 @@ msgstr "Café con leche"
 
 #: lib/Constants.vala:257
 msgid "Automatic"
-msgstr ""
+msgstr "Automático"
 
 #. / TRANSLATORS: a GLib.DateTime format showing the hour (12h format) with seconds
 #: lib/DateTime.vala:28
