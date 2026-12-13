@@ -1,3 +1,9 @@
+granite (6.3.0) resolute; urgency=medium
+
+  * Release 6.3.0 (#1119)
+
+ -- Ryo Nakano <ryonakaknock3@gmail.com>  Sun, 13 Dec 2026 21:30:17 +0900
+
 granite (6.2.0) bionic; urgency=medium
 
   * Release 6.2.0 (#540)
