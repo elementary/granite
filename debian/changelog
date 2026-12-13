@@ -1,3 +1,9 @@
+granite7 (7.9.0) resolute; urgency=medium
+
+  * Release 7.9.0 (#1120)
+
+ -- Ryo Nakano <ryonakaknock3@gmail.com>  Sun, 13 Dec 2026 21:32:57 +0900
+
 granite7 (7.8.1) jammy; urgency=medium
 
   * Release 7.8.1 (#960)
