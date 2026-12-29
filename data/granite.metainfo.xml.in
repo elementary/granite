@@ -27,6 +27,28 @@
   <update_contact>contact_at_elementary.io</update_contact>
 
   <releases>
+    <release version="9.0.0" date="2026-12-29" urgency="medium">
+      <description>
+        <p>Improvements:</p>
+        <ul>
+          <li>Updated translations</li>
+        </ul>
+      </description>
+      <issues>
+        <issue url="https://github.com/elementary/granite/issues/927">GtkEntry with success, warning, and error</issue>
+        <issue url="https://github.com/elementary/granite/issues/969">Gtk.LinkButton style</issue>
+        <issue url="https://github.com/elementary/granite/issues/975">The link in README is broken</issue>
+        <issue url="https://github.com/elementary/granite/issues/977">HeaderLabel: Expose label xalign property</issue>
+        <issue url="https://github.com/elementary/granite/issues/992">ListItem: setup_menu () function</issue>
+        <issue url="https://github.com/elementary/granite/issues/998">Replace dark stylesheet with media query</issue>
+        <issue url="https://github.com/elementary/granite/issues/1003">Missing icon (alias) adw-entry-edit-symbolic</issue>
+        <issue url="https://github.com/elementary/granite/issues/1012">Use open-menu-symbolic instead of pan-down-symbolic when Gtk.ArrowType.NONE is set</issue>
+        <issue url="https://github.com/elementary/granite/issues/1025">Drop-downs show no highlight when using keyboard navigation</issue>
+        <issue url="https://github.com/elementary/granite/issues/1033">Add has_frame properties to Box and Bin</issue>
+        <issue url="https://github.com/elementary/granite/issues/1041">Install Granite icons to disk</issue>
+      </issues>
+    </release>
+
     <release version="7.8.1" date="2026-03-17" urgency="medium">
       <description>
         <p>Improvements:</p>
