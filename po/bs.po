@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: granite\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-20 01:11+0000\n"
+"POT-Creation-Date: 2026-12-29 19:48+0000\n"
 "PO-Revision-Date: 2018-11-09 07:37+0000\n"
 "Last-Translator: Elvis Mujanović <elvis.mujanovic@gmail.com>\n"
 "Language-Team: Bosnian <https://weblate.elementary.io/projects/desktop/"
@@ -185,11 +185,11 @@ msgstr "%a, %e. %b"
 msgid "%b"
 msgstr "%b"
 
-#: lib/Widgets/HyperTextView.vala:266
+#: lib/Widgets/HyperTextView.vala:238
 msgid "Follow Link"
 msgstr ""
 
-#: lib/Widgets/HyperTextView.vala:267
+#: lib/Widgets/HyperTextView.vala:239
 msgid "Control + Click"
 msgstr ""
 
