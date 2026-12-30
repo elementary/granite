@@ -5,7 +5,6 @@ Maintainer: elementary <builds@elementary.io>
 Build-Depends: debhelper-compat (= 13),
                gobject-introspection (>= 1.41.4-1~),
                libgee-0.8-dev,
-               libgirepository1.0-dev,
                libgtk-4-dev (>= 4.22.0),
                libshumate-dev,
                meson (>= 0.57.0),
