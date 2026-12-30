@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: granite\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-20 01:11+0000\n"
+"POT-Creation-Date: 2026-12-29 19:48+0000\n"
 "PO-Revision-Date: 2019-04-12 13:25+0000\n"
 "Last-Translator: Prachi Joshi <josprachi@yahoo.com>\n"
 "Language-Team: Hindi <https://l10n.elementary.io/projects/desktop/granite/hi/"
@@ -178,11 +178,11 @@ msgstr ""
 msgid "%b"
 msgstr ""
 
-#: lib/Widgets/HyperTextView.vala:266
+#: lib/Widgets/HyperTextView.vala:238
 msgid "Follow Link"
 msgstr ""
 
-#: lib/Widgets/HyperTextView.vala:267
+#: lib/Widgets/HyperTextView.vala:239
 msgid "Control + Click"
 msgstr ""
 

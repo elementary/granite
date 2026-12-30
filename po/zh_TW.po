@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: granite\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-20 01:11+0000\n"
+"POT-Creation-Date: 2026-12-29 19:48+0000\n"
 "PO-Revision-Date: 2026-10-18 20:03+0000\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Chinese (Traditional Han script) <https://"
@@ -172,11 +172,11 @@ msgstr "%-m 月 %-d 日（%A）"
 msgid "%b"
 msgstr "%b"
 
-#: lib/Widgets/HyperTextView.vala:266
+#: lib/Widgets/HyperTextView.vala:238
 msgid "Follow Link"
 msgstr "開啟連結"
 
-#: lib/Widgets/HyperTextView.vala:267
+#: lib/Widgets/HyperTextView.vala:239
 msgid "Control + Click"
 msgstr "Ctrl + 點擊"
 

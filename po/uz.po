@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-20 01:11+0000\n"
+"POT-Creation-Date: 2026-12-29 19:48+0000\n"
 "PO-Revision-Date: 2024-02-22 04:12+0000\n"
 "Last-Translator: Shukrullo Turgunov <shookrullo@gmail.com>\n"
 "Language-Team: Uzbek <https://l10n.elementary.io/projects/desktop/granite/uz/"
@@ -169,11 +169,11 @@ msgstr ""
 msgid "%b"
 msgstr ""
 
-#: lib/Widgets/HyperTextView.vala:266
+#: lib/Widgets/HyperTextView.vala:238
 msgid "Follow Link"
 msgstr ""
 
-#: lib/Widgets/HyperTextView.vala:267
+#: lib/Widgets/HyperTextView.vala:239
 msgid "Control + Click"
 msgstr ""
 
