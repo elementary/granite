@@ -11,6 +11,10 @@ libgranite-9.so.9 libgranite9 #MINVER#
  granite_accel_label_set_action_name@Base 7.0.0
  granite_accel_label_set_label@Base 7.0.0
  granite_accel_to_string@Base 7.0.0
+ granite_accent_color_get_type@Base 9.0.0
+ granite_accent_color_to_css_class@Base 9.0.0
+ granite_accent_color_to_hex@Base 9.0.0
+ granite_accent_color_to_name@Base 9.0.0
  granite_back_button_construct@Base 7.7.0
  granite_back_button_get_label@Base 7.7.0
  granite_back_button_get_type@Base 7.7.0
@@ -18,14 +22,18 @@ libgranite-9.so.9 libgranite9 #MINVER#
  granite_back_button_set_label@Base 7.7.0
  granite_bin_construct@Base 7.6.0
  granite_bin_get_child@Base 7.6.0
+ granite_bin_get_has_frame@Base 9.0.0
  granite_bin_get_type@Base 7.6.0
  granite_bin_new@Base 7.6.0
  granite_bin_set_child@Base 7.6.0
+ granite_bin_set_has_frame@Base 9.0.0
  granite_box_construct@Base 7.7.0
  granite_box_get_child_spacing@Base 7.7.0
+ granite_box_get_has_frame@Base 9.0.0
  granite_box_get_type@Base 7.7.0
  granite_box_new@Base 7.7.0
  granite_box_set_child_spacing@Base 7.7.0
+ granite_box_set_has_frame@Base 9.0.0
  granite_box_spacing_get_type@Base 7.7.0
  granite_box_spacing_to_string@Base 7.7.0
  granite_contrasting_foreground_color@Base 7.0.0
