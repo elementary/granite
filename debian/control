@@ -46,6 +46,7 @@ Depends: gir1.2-granite-9.0 (= ${binary:Version}),
          ${gir:Depends},
          ${gir:Provides},
          ${misc:Depends}
+Provides: ${gir:Provides}
 Description: extension of GTK+ libraries (development files)
  Granite is an extension of GTK+. Among other things, it provides
  complex widgets and convenience functions designed for use in apps
