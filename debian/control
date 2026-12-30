@@ -2,10 +2,15 @@ Source: granite9
 Section: libs
 Priority: optional
 Maintainer: elementary <builds@elementary.io>
-Build-Depends: debhelper (>= 10.5.1),
+Build-Depends: debhelper-compat (= 13),
+               gir1.2-gdk-4.0-dev,
+               gir1.2-gee-0.8-dev,
+               gir1.2-gio-2.0-dev,
+               gir1.2-gobject-2.0-dev,
+               gir1.2-gtk-4.0-dev,
+               gir1.2-pango-1.0-dev,
                gobject-introspection (>= 1.41.4-1~),
                libgee-0.8-dev,
-               libgirepository1.0-dev,
                libgtk-4-dev (>= 4.22.0),
                libshumate-dev,
                meson (>= 0.57.0),
@@ -38,6 +43,8 @@ Depends: gir1.2-granite-9.0 (= ${binary:Version}),
          libglib2.0-dev,
          libgranite9 (= ${binary:Version}),
          libgtk-4-dev (>= 4.12.0),
+         ${gir:Depends},
+         ${gir:Provides},
          ${misc:Depends}
 Description: extension of GTK+ libraries (development files)
  Granite is an extension of GTK+. Among other things, it provides
