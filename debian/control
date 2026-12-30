@@ -3,6 +3,12 @@ Section: libs
 Priority: optional
 Maintainer: elementary <builds@elementary.io>
 Build-Depends: debhelper-compat (= 13),
+               gir1.2-gdk-4.0-dev,
+               gir1.2-gee-0.8-dev,
+               gir1.2-gio-2.0-dev,
+               gir1.2-gobject-2.0-dev,
+               gir1.2-gtk-4.0-dev,
+               gir1.2-pango-1.0-dev,
                gobject-introspection (>= 1.41.4-1~),
                libgee-0.8-dev,
                libgtk-4-dev (>= 4.22.0),
