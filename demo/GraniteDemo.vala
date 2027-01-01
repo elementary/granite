@@ -66,25 +66,25 @@ public class Granite.Demo : Gtk.Application {
             vexpand = true
         };
 
-        var dont_button = new Gtk.ToggleButton () {
+        var follow_system_button = new Gtk.ToggleButton () {
             action_name = "app.color-scheme",
             action_target = new Variant.uint32 (Gtk.InterfaceColorScheme.DEFAULT),
             icon_name = "preferences-system-symbolic",
             tooltip_text = "Follow system setting"
         };
 
-        var force_light = new Gtk.ToggleButton () {
+        var force_light_button = new Gtk.ToggleButton () {
             action_name = "app.color-scheme",
             action_target = new Variant.uint32 (Gtk.InterfaceColorScheme.LIGHT),
-            group = dont_button,
+            group = follow_system_button,
             icon_name = "display-brightness-symbolic",
             tooltip_text = "Light"
         };
 
-        var force_dark = new Gtk.ToggleButton () {
+        var force_dark_button = new Gtk.ToggleButton () {
             action_name = "app.color-scheme",
             action_target = new Variant.uint32 (Gtk.InterfaceColorScheme.DARK),
-            group = force_light,
+            group = force_light_button,
             icon_name = "weather-clear-night-symbolic",
             tooltip_text = "Dark"
         };
@@ -96,9 +96,9 @@ public class Granite.Demo : Gtk.Application {
             margin_end = 6,
             margin_top = 6
         };
-        style_box.append (force_light);
-        style_box.append (dont_button);
-        style_box.append (force_dark);
+        style_box.append (force_light_button);
+        style_box.append (follow_system_button);
+        style_box.append (force_dark_button);
 
         var start_box = new Granite.ToolBox () {
             content = stack_sidebar
