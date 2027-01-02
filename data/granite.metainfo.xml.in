@@ -27,7 +27,7 @@
   <update_contact>contact_at_elementary.io</update_contact>
 
   <releases>
-    <release version="9.0.0" date="2026-12-29" urgency="medium">
+    <release version="9.0.0" date="2026-12-30" urgency="medium">
       <description>
         <p>Improvements:</p>
         <ul>
